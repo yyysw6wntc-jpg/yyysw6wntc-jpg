@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Ganeah 👋
 
-<!--
-**yyysw6wntc-jpg/yyysw6wntc-jpg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year student based in Karnataka, India, graduating in 2027.
+I am building projects and looking for internship and early-career opportunities.
 
-Here are some ideas to get you started:
+## What I'm working on
+- My final-year project (coming soon)
+- Practising problem-solving and coding every week
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Languages I speak
+Kannada and English
+
+## Reach me
+- GitHub: @yyysw6wntc-jpg
